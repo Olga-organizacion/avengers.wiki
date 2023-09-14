@@ -1,0 +1,5 @@
+###Pasos a seguir
+1. Clonar proyecto
+2. Instalar las dependencias
+..
+3. Ejecutar
